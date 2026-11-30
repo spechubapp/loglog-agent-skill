@@ -1,0 +1,20 @@
+{
+  "idleGapMinutes": 25,
+  "durationScale": 1.0,
+  "roundIncrementHours": 0.25,
+  "ignorePaths": [
+    "~/dotfiles"
+  ],
+  "repoMappings": [
+    {
+      "pathContains": "/repos/acme-website/",
+      "contractName": "Acme Corp — Website Redesign",
+      "defaultTask": "Development"
+    },
+    {
+      "pathContains": "/repos/acme-api/",
+      "contractName": "Acme Corp — API Maintenance",
+      "defaultTask": null
+    }
+  ]
+}
